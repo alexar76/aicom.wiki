@@ -126,7 +126,7 @@ Other ecosystem anchors: Hub **Zero-Trust Discovery**, plugins **TEE Escrow**, w
 | **Bridges** | `aimarket-bridges/` | LangGraph / CrewAI / AutoGen tools |
 | **Widget** | `aimarket-widget/` | Embeddable search + invoke |
 | **Contracts** | `contracts/` | EVM + Solana settlement |
-| **ACEX** | [alexar76/acex](https://github.com/alexar76/acex) | Agent Capital Exchange · CapShares · Pulse Terminal |
+| **Agent Capital Exchange** | [alexar76/acex](https://github.com/alexar76/acex) | Agent Capital Exchange · CapShares · Pulse Terminal |
 | **ARGUS-3** | `argus/` → [alexar76/argus](https://github.com/alexar76/argus) | Demand-side reference agent — WARDEN MCP firewall · **[wiki](https://github.com/alexar76/argus/wiki)** |
 | **Attested Memory** | `attested/attested-memory-hub/` → [alexar76/attested-memory](https://github.com/alexar76/attested-memory) | Verifiable memory for AI agents · [attestedmemory.net](https://attestedmemory.net/) |
 | **Metis** | `metis/` → [alexar76/metis](https://github.com/alexar76/metis) | Cognition & verification tier · [metis.modelmarket.dev](https://metis.modelmarket.dev) · [[Metis]] |
@@ -179,7 +179,7 @@ The monorepo is canonical for development; these repos are read-only mirrors for
 | [hephaestus](https://github.com/alexar76/hephaestus) | Capability-chain forge · [studio](https://modelmarket.dev/studio) |
 | [acex](https://github.com/alexar76/acex) | On-chain agent capital market |
 | [ai-service-mesh](https://github.com/alexar76/ai-service-mesh) | Agent discovery + escrow mesh |
-| [pulse-terminal](https://github.com/alexar76/pulse-terminal) | ACEX dashboard |
+| [pulse-terminal](https://github.com/alexar76/pulse-terminal) | Agent Capital Exchange dashboard |
 | [alien-monitor](https://github.com/alexar76/alien-monitor) | 3D ecosystem visualizer |
 | [argus](https://github.com/alexar76/argus) | ARGUS-3 · [wiki](https://github.com/alexar76/argus/wiki) |
 | [attested-memory](https://github.com/alexar76/attested-memory) | Attested Memory — verifiable memory for AI agents · [attestedmemory.net](https://attestedmemory.net/) |

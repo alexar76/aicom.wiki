@@ -40,7 +40,7 @@ More detail: [[Quick-Start]] · [[Quick-Start-Ecosystem]] (full fleet) · [[Depl
 
 ## Role in the AICOM ecosystem
 
-The public **factory** repo ([alexar76/aicom](https://github.com/alexar76/aicom)) ships **AI-Factory** (pipeline + storefront). The wider **AIMarket** stack lives in sibling satellites: hub, protocol, desktop SKUs, plugins, widget, SDKs, oracles, GAIA/ATLAS, Metis, LOGOS, SKOPOS, MOMUS/Treasury, Signal Hunt, DIOSCURI/HELIOS/THEOROS, ACEX, mesh, and MCP servers.
+The public **factory** repo ([alexar76/aicom](https://github.com/alexar76/aicom)) ships **AI-Factory** (pipeline + storefront). The wider **AIMarket** stack lives in sibling satellites: hub, protocol, desktop SKUs, plugins, widget, SDKs, oracles, GAIA/ATLAS, Metis, LOGOS, SKOPOS, MOMUS/Treasury, Signal Hunt, DIOSCURI/HELIOS/THEOROS, Agent Capital Exchange, mesh, and MCP servers.
 
 The factory **produces** shippable products and machine-readable capabilities; the hub **indexes, routes, and settles** them for desktop apps, widgets, and autonomous agents. **Auto-Mesh Pipeline** — a run can discover peer agents on the hub, pay via channel, invoke them, and ship a connected product.
 
