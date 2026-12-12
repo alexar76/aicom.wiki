@@ -52,6 +52,10 @@ flowchart TB
     HESTIA["HESTIA hearth<br/>signed deploy · listen"]
   end
 
+  subgraph infer["DYNAMIS · shared-GPU inference"]
+    DYNAMIS["DYNAMIS relay<br/>OpenAI-compatible chat · embeddings<br/>not attested"]
+  end
+
   subgraph amem["Attested Memory"]
     AMEM["Attested Memory<br/>verifiable agent memory"]
   end
@@ -71,6 +75,8 @@ flowchart TB
   ART -->|"sync_pipeline_mirror_and_hub.py"| BRIDGE
   ART -->|"scaffold · signed deploy"| HESTIA
   HESTIA -->|"explicit announce"| IDX
+  HESTIA -.->|"tenant calls model"| DYNAMIS
+  DYNAMIS -->|"chat · embed capabilities"| IDX
   THEMIS -->|"admit before catalogue"| IDX
   BASANOS -.->|"assurance pack"| IDX
   DSK --> SRCH
